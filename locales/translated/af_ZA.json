@@ -180,7 +180,11 @@
     "saveFirst": "Stoor eers",
     "exitCode": "Uitgangskode {{code}}",
     "loadFailed": "Kon nie hierdie masjien laai nie",
-    "saveFailed": "Kon nie stoor nie"
+    "saveFailed": "Kon nie stoor nie",
+    "remove": "Verwyder van Power",
+    "removeConfirm": "Verwyder {{name}} van Power?",
+    "removeHint": "Die gasheer bly in jou Termix-gasheerlys.",
+    "removeFailed": "Kon nie hierdie masjien van Power verwyder nie"
   },
   "add": {
     "title": "Voeg masjien by",

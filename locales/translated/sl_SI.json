@@ -180,7 +180,11 @@
     "saveFirst": "Najprej shrani",
     "exitCode": "Izhodna koda {{code}}",
     "loadFailed": "Te naprave ni bilo mogoče naložiti",
-    "saveFailed": "Shranjevanje ni uspelo"
+    "saveFailed": "Shranjevanje ni uspelo",
+    "remove": "Odstrani iz Power",
+    "removeConfirm": "Ali želite odstraniti {{name}} iz Power?",
+    "removeHint": "Gostitelj ostane na vašem seznamu gostiteljev Termix.",
+    "removeFailed": "Te naprave ni bilo mogoče odstraniti iz Power"
   },
   "add": {
     "title": "Dodaj napravo",

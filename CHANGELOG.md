@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0
+
+### Added
+
+- Remove a device from Power while keeping its Termix host
+
 ## 1.3.0
 
 ### Changed

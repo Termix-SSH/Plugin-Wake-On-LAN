@@ -180,7 +180,11 @@
     "saveFirst": "Spara först",
     "exitCode": "Avslutningskod {{code}}",
     "loadFailed": "Kunde inte läsa in den här maskinen",
-    "saveFailed": "Kunde inte spara"
+    "saveFailed": "Kunde inte spara",
+    "remove": "Ta bort från Power",
+    "removeConfirm": "Ta bort {{name}} från Power?",
+    "removeHint": "Värdbehållningen finns kvar i din Termix-värdlista.",
+    "removeFailed": "Kunde inte ta bort denna maskin från Power"
   },
   "add": {
     "title": "Lägg till maskin",

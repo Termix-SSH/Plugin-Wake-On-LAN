@@ -180,7 +180,11 @@
     "saveFirst": "Simpan terlebih dahulu",
     "exitCode": "Kode keluar {{code}}",
     "loadFailed": "Tidak dapat memuat mesin ini",
-    "saveFailed": "Tidak dapat menyimpan"
+    "saveFailed": "Tidak dapat menyimpan",
+    "remove": "Hapus dari Power",
+    "removeConfirm": "Hapus {{name}} dari Power?",
+    "removeHint": "Host tetap ada di daftar host Termix Anda.",
+    "removeFailed": "Gagal menghapus mesin ini dari Power"
   },
   "add": {
     "title": "Tambah mesin",

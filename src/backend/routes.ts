@@ -279,6 +279,37 @@ export function registerWakeOnLanRoutes(
 
   /**
    * @openapi
+   * /plugin-api/wake-on-lan/devices/{hostId}:
+   *   delete:
+   *     summary: Remove a host from the Power list
+   *     tags: [Wake-on-LAN]
+   *     parameters:
+   *       - in: path
+   *         name: hostId
+   *         required: true
+   *         schema:
+   *           type: integer
+   *     responses:
+   *       204:
+   *         description: Power disabled for this host
+   *       403:
+   *         description: Needs edit access
+   *       404:
+   *         description: Host not found
+   */
+  router.delete("/devices/:hostId", async (req: Request, res: Response) => {
+    const hostId = intParam(req.params.hostId);
+    const host = hostId ? await ctx.hosts.get(hostId) : null;
+    if (!host) return res.status(404).json({ error: "Host not found" });
+    if (!(await allowed("edit", host.id))) {
+      return res.status(403).json({ error: "You can't edit this host" });
+    }
+    await ctx.settings.setHost(host.id, "enablePower", false);
+    res.status(204).end();
+  });
+
+  /**
+   * @openapi
    * /plugin-api/wake-on-lan/devices:
    *   post:
    *     summary: Add a new host with Power on

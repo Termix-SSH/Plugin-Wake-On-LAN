@@ -180,7 +180,11 @@
     "saveFirst": "Lagre først",
     "exitCode": "Avslutningskode {{code}}",
     "loadFailed": "Kunne ikke laste denne maskinen",
-    "saveFailed": "Kunne ikke lagre"
+    "saveFailed": "Kunne ikke lagre",
+    "remove": "Fjern fra Power",
+    "removeConfirm": "Fjerne {{name}} fra Power?",
+    "removeHint": "Vertsmaskinen forblir i listen over verter i Termix.",
+    "removeFailed": "Kunne ikke fjerne denne maskinen fra Power"
   },
   "add": {
     "title": "Legg til maskin",

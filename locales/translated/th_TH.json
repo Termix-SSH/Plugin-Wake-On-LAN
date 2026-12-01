@@ -180,7 +180,11 @@
     "saveFirst": "บันทึกก่อน",
     "exitCode": "รหัสการออก {{code}}",
     "loadFailed": "ไม่สามารถโหลดเครื่องนี้ได้",
-    "saveFailed": "ไม่สามารถบันทึกได้"
+    "saveFailed": "ไม่สามารถบันทึกได้",
+    "remove": "ลบออกจาก Power",
+    "removeConfirm": "ต้องการลบ {{name}} ออกจาก Power หรือไม่?",
+    "removeHint": "โฮสต์จะยังคงอยู่ในรายการโฮสต์ของ Termix ของคุณ",
+    "removeFailed": "ไม่สามารถลบเครื่องนี้จาก Power ได้"
   },
   "add": {
     "title": "เพิ่มเครื่อง",

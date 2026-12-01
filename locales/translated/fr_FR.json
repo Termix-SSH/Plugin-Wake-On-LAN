@@ -180,7 +180,11 @@
     "saveFirst": "Enregistrer d'abord",
     "exitCode": "Code de sortie {{code}}",
     "loadFailed": "Impossible de charger cette machine",
-    "saveFailed": "Impossible d'enregistrer"
+    "saveFailed": "Impossible d'enregistrer",
+    "remove": "Retirer de Power",
+    "removeConfirm": "Retirer {{name}} de Power ?",
+    "removeHint": "L'hôte reste dans votre liste d'hôtes Termix.",
+    "removeFailed": "Impossible de retirer cette machine de Power"
   },
   "add": {
     "title": "Ajouter une machine",

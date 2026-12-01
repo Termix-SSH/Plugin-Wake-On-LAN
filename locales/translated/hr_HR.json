@@ -180,7 +180,11 @@
     "saveFirst": "Prvo spremite",
     "exitCode": "Izlazni kod {{code}}",
     "loadFailed": "Nije moguće učitati ovaj stroj",
-    "saveFailed": "Nije moguće spremiti"
+    "saveFailed": "Nije moguće spremiti",
+    "remove": "Ukloni iz Powera",
+    "removeConfirm": "Ukloniti {{name}} iz Powera?",
+    "removeHint": "Računalo ostaje na vašem Termix popisu računala.",
+    "removeFailed": "Nije moguće ukloniti ovo računalo iz Powera"
   },
   "add": {
     "title": "Dodaj stroj",

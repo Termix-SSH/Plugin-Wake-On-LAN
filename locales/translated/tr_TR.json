@@ -180,7 +180,11 @@
     "saveFirst": "Önce kaydet",
     "exitCode": "Çıkış kodu {{code}}",
     "loadFailed": "Bu makine yüklenemedi",
-    "saveFailed": "Kaydedilemedi"
+    "saveFailed": "Kaydedilemedi",
+    "remove": "Güçten Kaldır",
+    "removeConfirm": "{{name}} gücünden kaldırılsın mı?",
+    "removeHint": "Sunucu Termix sunucu listenizde kalır.",
+    "removeFailed": "Bu makine gücünden kaldırılamadı"
   },
   "add": {
     "title": "Makine ekle",

@@ -180,7 +180,11 @@
     "saveFirst": "Tallenna ensin",
     "exitCode": "Poistumisarvo {{code}}",
     "loadFailed": "Laitteen lataaminen epäonnistui",
-    "saveFailed": "Tallentaminen epäonnistui"
+    "saveFailed": "Tallentaminen epäonnistui",
+    "remove": "Poista Powerista",
+    "removeConfirm": "Poistetaanko {{name}} Powerista?",
+    "removeHint": "Isäntä pysyy Termixin isäntälistalla.",
+    "removeFailed": "Konetta ei voitu poistaa Powerista"
   },
   "add": {
     "title": "Lisää laite",

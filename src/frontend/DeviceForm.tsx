@@ -29,7 +29,13 @@ import type {
   TestResult,
   WakeMode,
 } from "../shared/types";
-import { errorMessage, getDevice, saveDevice, testCommand } from "./api";
+import {
+  errorMessage,
+  getDevice,
+  removeDevice,
+  saveDevice,
+  testCommand,
+} from "./api";
 import { reloadDevices, useDevices } from "./status-store";
 
 const SERVER = "server";
@@ -61,6 +67,7 @@ export function DeviceForm({
   });
   const [dirty, setDirty] = useState(false);
   const [saving, setSaving] = useState(false);
+  const [removing, setRemoving] = useState(false);
   const [error, setError] = useState("");
   const [result, setResult] = useState<
     (TestResult & { kind: CommandKind }) | null
@@ -120,6 +127,26 @@ export function DeviceForm({
       setError(errorMessage(e, t("device.saveFailed")));
     } finally {
       setSaving(false);
+    }
+  };
+
+  const remove = async () => {
+    const ok = await confirm({
+      title: t("device.removeConfirm", { name }),
+      description: t("device.removeHint"),
+      confirmLabel: t("device.remove"),
+    });
+    if (!ok) return;
+    setRemoving(true);
+    setError("");
+    try {
+      await removeDevice(hostId);
+      await reloadDevices();
+      onClose();
+    } catch (e) {
+      setError(errorMessage(e, t("device.removeFailed")));
+    } finally {
+      setRemoving(false);
     }
   };
 
@@ -183,6 +210,17 @@ export function DeviceForm({
       }}
       title={name || t("device.title")}
       icon={<Power className="size-4" />}
+      actions={
+        form && (
+          <Button
+            variant="outline"
+            disabled={saving || removing}
+            onClick={() => void remove()}
+          >
+            {t("device.remove")}
+          </Button>
+        )
+      }
       footer={
         <FormFooter
           onCancel={onClose}
@@ -194,7 +232,7 @@ export function DeviceForm({
               <span className="text-destructive">{error}</span>
             ) : undefined
           }
-          disabled={!form}
+          disabled={!form || removing}
         />
       }
     >

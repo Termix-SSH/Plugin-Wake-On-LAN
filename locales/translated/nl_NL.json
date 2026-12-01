@@ -180,7 +180,11 @@
     "saveFirst": "Eerst opslaan",
     "exitCode": "Exitcode {{code}}",
     "loadFailed": "Kon deze machine niet laden",
-    "saveFailed": "Kon niet opslaan"
+    "saveFailed": "Kon niet opslaan",
+    "remove": "Verwijderen uit Power",
+    "removeConfirm": "Verwijder {{name}} uit Power?",
+    "removeHint": "De host blijft in je Termix-hostlijst staan.",
+    "removeFailed": "Kon deze machine niet uit Power verwijderen"
   },
   "add": {
     "title": "Machine toevoegen",

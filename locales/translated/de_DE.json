@@ -180,7 +180,11 @@
     "saveFirst": "Zuerst speichern",
     "exitCode": "Exit-Code {{code}}",
     "loadFailed": "Diese Maschine konnte nicht geladen werden",
-    "saveFailed": "Speichern fehlgeschlagen"
+    "saveFailed": "Speichern fehlgeschlagen",
+    "remove": "Aus Power entfernen",
+    "removeConfirm": "{{name}} aus Power entfernen?",
+    "removeHint": "Der Host bleibt in Ihrer Termix-Hostliste.",
+    "removeFailed": "Dieser Rechner konnte nicht aus Power entfernt werden"
   },
   "add": {
     "title": "Maschine hinzufügen",

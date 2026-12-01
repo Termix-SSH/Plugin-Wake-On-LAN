@@ -180,7 +180,11 @@
     "saveFirst": "Save first",
     "exitCode": "Exit code {{code}}",
     "loadFailed": "Could not load this machine",
-    "saveFailed": "Could not save"
+    "saveFailed": "Could not save",
+    "remove": "Remove from Power",
+    "removeConfirm": "Remove {{name}} from Power?",
+    "removeHint": "The host stays in your Termix host list.",
+    "removeFailed": "Could not remove this machine from Power"
   },
   "add": {
     "title": "Add machine",

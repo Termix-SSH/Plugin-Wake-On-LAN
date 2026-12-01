@@ -180,7 +180,11 @@
     "saveFirst": "Gem først",
     "exitCode": "Afslutningskode {{code}}",
     "loadFailed": "Kunne ikke indlæse denne maskine",
-    "saveFailed": "Kunne ikke gemme"
+    "saveFailed": "Kunne ikke gemme",
+    "remove": "Fjern fra Power",
+    "removeConfirm": "Fjern {{name}} fra Power?",
+    "removeHint": "Værten forbliver på din Termix-værtsliste.",
+    "removeFailed": "Kunne ikke fjerne denne maskine fra Power"
   },
   "add": {
     "title": "Tilføj maskine",

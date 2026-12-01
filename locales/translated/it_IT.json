@@ -180,7 +180,11 @@
     "saveFirst": "Salva prima",
     "exitCode": "Codice di uscita {{code}}",
     "loadFailed": "Impossibile caricare questa macchina",
-    "saveFailed": "Impossibile salvare"
+    "saveFailed": "Impossibile salvare",
+    "remove": "Rimuovi da Power",
+    "removeConfirm": "Rimuovere {{name}} da Power?",
+    "removeHint": "L'host rimane nella tua lista host di Termix.",
+    "removeFailed": "Impossibile rimuovere questa macchina da Power"
   },
   "add": {
     "title": "Aggiungi macchina",

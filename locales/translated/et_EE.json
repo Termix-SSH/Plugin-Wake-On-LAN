@@ -180,7 +180,11 @@
     "saveFirst": "Salvesta esmalt",
     "exitCode": "Väljumiskood {{code}}",
     "loadFailed": "Selle masina laadimine ei õnnestunud",
-    "saveFailed": "Salvestamine ei õnnestunud"
+    "saveFailed": "Salvestamine ei õnnestunud",
+    "remove": "Eemalda Powerist",
+    "removeConfirm": "Kas eemaldada {{name}} Powerist?",
+    "removeHint": "Host jääb sinu Termixi hostide nimekirja.",
+    "removeFailed": "Selle masina eemaldamine Powerist ei õnnestunud"
   },
   "add": {
     "title": "Lisa masin",

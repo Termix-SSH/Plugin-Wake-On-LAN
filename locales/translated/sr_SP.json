@@ -180,7 +180,11 @@
     "saveFirst": "Прво сачувајте",
     "exitCode": "Излазни код {{code}}",
     "loadFailed": "Није могуће учитати овај уређај",
-    "saveFailed": "Није могуће сачувати"
+    "saveFailed": "Није могуће сачувати",
+    "remove": "Уклони из Power-а",
+    "removeConfirm": "Уклонити {{name}} из Power-а?",
+    "removeHint": "Хост остаје у вашој листи хостова у Termix-у.",
+    "removeFailed": "Није могуће уклонити овај уређај из Power-а"
   },
   "add": {
     "title": "Додај уређај",

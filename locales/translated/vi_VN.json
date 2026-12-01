@@ -180,7 +180,11 @@
     "saveFirst": "Hãy lưu trước",
     "exitCode": "Mã thoát {{code}}",
     "loadFailed": "Không thể tải máy này",
-    "saveFailed": "Không thể lưu"
+    "saveFailed": "Không thể lưu",
+    "remove": "Xóa khỏi Power",
+    "removeConfirm": "Xóa {{name}} khỏi Power?",
+    "removeHint": "Máy chủ vẫn nằm trong danh sách máy chủ của Termix.",
+    "removeFailed": "Không thể xóa máy này khỏi Power"
   },
   "add": {
     "title": "Thêm máy",

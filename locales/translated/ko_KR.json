@@ -180,7 +180,11 @@
     "saveFirst": "먼저 저장하세요",
     "exitCode": "종료 코드 {{code}}",
     "loadFailed": "이 기기를 로드할 수 없습니다",
-    "saveFailed": "저장할 수 없습니다"
+    "saveFailed": "저장할 수 없습니다",
+    "remove": "Power에서 제거",
+    "removeConfirm": "{{name}}을(를) Power에서 제거하시겠습니까?",
+    "removeHint": "호스트는 Termix 호스트 목록에 그대로 유지됩니다.",
+    "removeFailed": "이 기기를 Power에서 제거할 수 없습니다"
   },
   "add": {
     "title": "기기 추가",

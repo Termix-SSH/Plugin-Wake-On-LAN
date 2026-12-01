@@ -180,7 +180,11 @@
     "saveFirst": "Vispirms saglabājiet",
     "exitCode": "Izejas kods {{code}}",
     "loadFailed": "Neizdevās ielādēt šo ierīci",
-    "saveFailed": "Neizdevās saglabāt"
+    "saveFailed": "Neizdevās saglabāt",
+    "remove": "Noņemt no Power",
+    "removeConfirm": "Vai noņemt {{name}} no Power?",
+    "removeHint": "Hosts paliks jūsu Termix hostu sarakstā.",
+    "removeFailed": "Neizdevās noņemt šo mašīnu no Power"
   },
   "add": {
     "title": "Pievienot ierīci",

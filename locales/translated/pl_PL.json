@@ -180,7 +180,11 @@
     "saveFirst": "Najpierw zapisz",
     "exitCode": "Kod zakończenia {{code}}",
     "loadFailed": "Nie udało się załadować tego urządzenia",
-    "saveFailed": "Nie udało się zapisać"
+    "saveFailed": "Nie udało się zapisać",
+    "remove": "Usuń z Power",
+    "removeConfirm": "Usunąć {{name}} z Power?",
+    "removeHint": "Host pozostanie na liście hostów w Termix.",
+    "removeFailed": "Nie udało się usunąć tego urządzenia z Power"
   },
   "add": {
     "title": "Dodaj urządzenie",

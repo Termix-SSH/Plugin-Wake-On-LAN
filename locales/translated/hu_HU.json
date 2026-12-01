@@ -180,7 +180,11 @@
     "saveFirst": "Először mentse el",
     "exitCode": "Kilépési kód: {{code}}",
     "loadFailed": "Nem sikerült betölteni ezt a gépet",
-    "saveFailed": "Nem sikerült menteni"
+    "saveFailed": "Nem sikerült menteni",
+    "remove": "Eltávolítás a Powerből",
+    "removeConfirm": "Eltávolítja a(z) {{name}} gépet a Powerből?",
+    "removeHint": "A gép megmarad a Termix gép-listájában.",
+    "removeFailed": "Nem sikerült eltávolítani ezt a gépet a Powerből"
   },
   "add": {
     "title": "Gép hozzáadása",

@@ -180,7 +180,11 @@
     "saveFirst": "Pirmiausia išsaugokite",
     "exitCode": "Išėjimo kodas {{code}}",
     "loadFailed": "Nepavyko įkelti šio kompiuterio",
-    "saveFailed": "Nepavyko išsaugoti"
+    "saveFailed": "Nepavyko išsaugoti",
+    "remove": "Pašalinti iš Power",
+    "removeConfirm": "Pašalinti {{name}} iš Power?",
+    "removeHint": "Šeimininkas lieka jūsų Termix šeimininkų sąraše.",
+    "removeFailed": "Nepavyko pašalinti šio kompiuterio iš Power"
   },
   "add": {
     "title": "Pridėti kompiuterį",

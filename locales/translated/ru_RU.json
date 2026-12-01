@@ -180,7 +180,11 @@
     "saveFirst": "Сначала сохраните",
     "exitCode": "Код выхода {{code}}",
     "loadFailed": "Не удалось загрузить этот компьютер",
-    "saveFailed": "Не удалось сохранить"
+    "saveFailed": "Не удалось сохранить",
+    "remove": "Удалить из Power",
+    "removeConfirm": "Удалить {{name}} из Power?",
+    "removeHint": "Хост останется в списке хостов Termix.",
+    "removeFailed": "Не удалось удалить этот хост из Power"
   },
   "add": {
     "title": "Добавить компьютер",

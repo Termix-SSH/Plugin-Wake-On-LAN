@@ -180,7 +180,11 @@
     "saveFirst": "请先保存",
     "exitCode": "退出代码 {{code}}",
     "loadFailed": "无法加载此设备",
-    "saveFailed": "保存失败"
+    "saveFailed": "保存失败",
+    "remove": "从 Power 中移除",
+    "removeConfirm": "确定要从 Power 中移除 {{name}} 吗？",
+    "removeHint": "该主机仍会保留在您的 Termix 主机列表中。",
+    "removeFailed": "无法将此机器从 Power 中移除"
   },
   "add": {
     "title": "添加设备",

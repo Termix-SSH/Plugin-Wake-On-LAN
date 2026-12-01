@@ -56,6 +56,9 @@ export const getDevice = async (hostId: number) =>
 export const saveDevice = (hostId: number, input: DeviceInput) =>
   api().put(`/devices/${hostId}`, input);
 
+export const removeDevice = (hostId: number) =>
+  api().delete(`/devices/${hostId}`);
+
 export const addDevice = async (input: {
   name: string;
   ip: string;

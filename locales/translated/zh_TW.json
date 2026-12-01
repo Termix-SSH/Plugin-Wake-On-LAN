@@ -180,7 +180,11 @@
     "saveFirst": "請先儲存",
     "exitCode": "結束代碼 {{code}}",
     "loadFailed": "無法載入此機器",
-    "saveFailed": "無法儲存"
+    "saveFailed": "無法儲存",
+    "remove": "從 Power 移除",
+    "removeConfirm": "要將 {{name}} 從 Power 移除嗎？",
+    "removeHint": "該主機仍會保留在您的 Termix 主機清單中。",
+    "removeFailed": "無法將此機器從 Power 移除"
   },
   "add": {
     "title": "新增機器",

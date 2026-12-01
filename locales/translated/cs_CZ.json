@@ -180,7 +180,11 @@
     "saveFirst": "Nejprve uložte",
     "exitCode": "Kód ukončení {{code}}",
     "loadFailed": "Tento stroj se nepodařilo načíst",
-    "saveFailed": "Uložení se nezdařilo"
+    "saveFailed": "Uložení se nezdařilo",
+    "remove": "Odstranit z Power",
+    "removeConfirm": "Odstranit {{name}} z Power?",
+    "removeHint": "Host zůstane ve vašem seznamu hostů v Termix.",
+    "removeFailed": "Tento stroj se nepodařilo odstranit z Power"
   },
   "add": {
     "title": "Přidat stroj",

@@ -180,7 +180,11 @@
     "saveFirst": "יש לשמור תחילה",
     "exitCode": "קוד יציאה {{code}}",
     "loadFailed": "לא ניתן לטעון מכונה זו",
-    "saveFailed": "לא ניתן לשמור"
+    "saveFailed": "לא ניתן לשמור",
+    "remove": "הסר מ-Power",
+    "removeConfirm": "להסיר את {{name}} מ-Power?",
+    "removeHint": "המארח נשאר ברשימת המארחים שלך ב-Termix.",
+    "removeFailed": "לא ניתן היה להסיר מכונה זו מ-Power"
   },
   "add": {
     "title": "הוספת מכונה",

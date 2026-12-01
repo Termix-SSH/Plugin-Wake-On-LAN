@@ -180,7 +180,11 @@
     "saveFirst": "احفظ أولاً",
     "exitCode": "رمز الخروج {{code}}",
     "loadFailed": "تعذر تحميل هذه الآلة",
-    "saveFailed": "تعذر الحفظ"
+    "saveFailed": "تعذر الحفظ",
+    "remove": "إزالة من Power",
+    "removeConfirm": "إزالة {{name}} من Power؟",
+    "removeHint": "سيظل المضيف موجوداً في قائمة مضيفي Termix.",
+    "removeFailed": "تعذر إزالة هذا الجهاز من Power"
   },
   "add": {
     "title": "إضافة آلة",

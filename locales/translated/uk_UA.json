@@ -180,7 +180,11 @@
     "saveFirst": "Спочатку збережіть",
     "exitCode": "Код виходу {{code}}",
     "loadFailed": "Не вдалося завантажити цей пристрій",
-    "saveFailed": "Не вдалося зберегти"
+    "saveFailed": "Не вдалося зберегти",
+    "remove": "Видалити з Power",
+    "removeConfirm": "Видалити {{name}} з Power?",
+    "removeHint": "Хост залишиться у вашому списку хостів Termix.",
+    "removeFailed": "Не вдалося видалити цей пристрій з Power"
   },
   "add": {
     "title": "Додати пристрій",

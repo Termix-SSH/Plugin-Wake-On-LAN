@@ -36,6 +36,14 @@
         "min": "connect"
       }
     },
+    "DELETE /plugin-api/wake-on-lan/devices/:hostId": {
+      "access": "user",
+      "resource": {
+        "kind": "host",
+        "min": "edit"
+      },
+      "destructive": true
+    },
     "POST /plugin-api/wake-on-lan/devices/:hostId/shutdown": {
       "access": "user",
       "permission": "wake-on-lan.shutdown",

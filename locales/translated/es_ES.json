@@ -180,7 +180,11 @@
     "saveFirst": "Guardar primero",
     "exitCode": "Código de salida {{code}}",
     "loadFailed": "No se ha podido cargar este equipo",
-    "saveFailed": "No se ha podido guardar"
+    "saveFailed": "No se ha podido guardar",
+    "remove": "Desconectar de Power",
+    "removeConfirm": "¿Desconectar {{name}} de Power?",
+    "removeHint": "El host permanece en tu lista de hosts de Termix.",
+    "removeFailed": "No se ha podido desconectar este equipo de Power"
   },
   "add": {
     "title": "Añadir equipo",

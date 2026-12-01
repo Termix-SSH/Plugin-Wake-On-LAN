@@ -180,7 +180,11 @@
     "saveFirst": "Desa primer",
     "exitCode": "Codi de sortida {{code}}",
     "loadFailed": "No s'ha pogut carregar aquest ordinador",
-    "saveFailed": "No s'ha pogut desar"
+    "saveFailed": "No s'ha pogut desar",
+    "remove": "Eliminar de Power",
+    "removeConfirm": "Vols eliminar {{name}} de Power?",
+    "removeHint": "L'amfitrió es manté a la llista d'amfitrions de Termix.",
+    "removeFailed": "No s'ha pogut eliminar aquest equip de Power"
   },
   "add": {
     "title": "Afegeix un ordinador",

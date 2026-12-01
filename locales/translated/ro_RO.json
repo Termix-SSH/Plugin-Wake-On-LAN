@@ -180,7 +180,11 @@
     "saveFirst": "Salvați mai întâi",
     "exitCode": "Cod de ieșire {{code}}",
     "loadFailed": "Nu s-a putut încărca acest dispozitiv",
-    "saveFailed": "Nu s-a putut salva"
+    "saveFailed": "Nu s-a putut salva",
+    "remove": "Elimină din Power",
+    "removeConfirm": "Elimină {{name}} din Power?",
+    "removeHint": "Gazda rămâne în lista ta de gazde Termix.",
+    "removeFailed": "Nu s-a putut elimina acest dispozitiv din Power"
   },
   "add": {
     "title": "Adăugare dispozitiv",

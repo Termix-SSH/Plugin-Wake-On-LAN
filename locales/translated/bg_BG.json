@@ -180,7 +180,11 @@
     "saveFirst": "Запазете първо",
     "exitCode": "Код за изход {{code}}",
     "loadFailed": "Не може да се зареди този уред",
-    "saveFailed": "Не може да се запази"
+    "saveFailed": "Не може да се запази",
+    "remove": "Премахване от Power",
+    "removeConfirm": "Премахване на {{name}} от Power?",
+    "removeHint": "Хостът остава в списъка с хостове на Termix.",
+    "removeFailed": "Неуспешно премахване на този компютър от Power"
   },
   "add": {
     "title": "Добавяне на уред",

@@ -155,6 +155,22 @@ describe("routes", () => {
   });
 
   describe("saving", () => {
+    it("removes a device from Power while keeping its host", async () => {
+      server = await startServer({
+        hosts: [hostOf(1)],
+        permissions: ALL_PERMISSIONS,
+      });
+      const saved = await server.request("PUT", "/devices/1", {
+        body: input(),
+      });
+      expect(saved.status).toBe(200);
+      expect((await server.request("DELETE", "/devices/1")).status).toBe(204);
+      expect((await server.request("GET", "/devices")).body.devices).toEqual(
+        [],
+      );
+      expect((await server.request("GET", "/devices/1")).status).toBe(200);
+    });
+
     it("lists a device once it is saved, without its passwords", async () => {
       server = await startServer({
         hosts: [hostOf(1)],

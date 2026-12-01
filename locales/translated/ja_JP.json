@@ -180,7 +180,11 @@
     "saveFirst": "まず保存してください",
     "exitCode": "終了コード {{code}}",
     "loadFailed": "このマシンを読み込めませんでした",
-    "saveFailed": "保存できませんでした"
+    "saveFailed": "保存できませんでした",
+    "remove": "Power から削除",
+    "removeConfirm": "{{name}} を Power から削除しますか？",
+    "removeHint": "ホストは Termix のホストリストに残ります。",
+    "removeFailed": "このマシンを Power から削除できませんでした"
   },
   "add": {
     "title": "マシンの追加",
