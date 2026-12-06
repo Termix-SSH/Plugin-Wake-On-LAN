@@ -151,6 +151,29 @@ describe("power dashboard card", () => {
 });
 
 describe("power tab", () => {
+  it("reads the list view from the plugin appearance settings", async () => {
+    rendered = await renderWithApp(plugin, {
+      manifest: {
+        ...manifest,
+        contributes: {
+          ...manifest.contributes,
+          uiPresets: {
+            simple: {},
+            balanced: { viewMode: "list" },
+            advanced: {},
+          },
+        },
+      },
+      locales,
+      api: stubApi([device()]) as never,
+    });
+    rendered.renderTab("power", { isVisible: true, tab: {} });
+    expect(await screen.findByRole("table")).toBeTruthy();
+    expect(
+      screen.getByRole("button", { name: "List" }).getAttribute("aria-pressed"),
+    ).toBe("true");
+  });
+
   it("shows devices with their folder and a scan button", async () => {
     const api = stubApi([device({ folder: "Home", openPorts: [22] })]);
     rendered = await renderWithApp(plugin, {
