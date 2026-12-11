@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.1
+
+### Fixed
+
+- The Power tab saves the selected list or grid view
+
 ## 1.4.0
 
 ### Added

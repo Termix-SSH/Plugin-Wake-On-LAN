@@ -41,7 +41,7 @@ export function PowerTab({
 }) {
   const { t, language } = useTranslation();
   const confirm = useConfirm();
-  const panel = usePluginPanelView("power-");
+  const panel = usePluginPanelView();
   const { devices, can, loaded, failed } = useDevices(isVisible);
   const [search, setSearch] = useState("");
   const [view, setView] = useState<View>({ kind: "list" });
