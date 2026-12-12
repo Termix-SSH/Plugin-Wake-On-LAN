@@ -224,6 +224,38 @@ function validLink(url: string): boolean {
 }
 
 /** The first problem with a save, or null. */
+const TEXT_FIELDS = [
+  "macAddress",
+  "broadcastAddress",
+  "lanIp",
+  "netmask",
+  "description",
+  "linkUrl",
+  "wakeCommand",
+  "wakeCron",
+  "ports",
+  "pingCommand",
+  "shutdownCommand",
+  "shutdownCron",
+  "solUser",
+] as const;
+
+/** Fills missing text fields with ""; null when a field has the wrong type. */
+export function normalizeInput(body: unknown): DeviceInput | null {
+  if (typeof body !== "object" || body === null || Array.isArray(body)) {
+    return null;
+  }
+  const input = { ...(body as Record<string, unknown>) };
+  for (const key of TEXT_FIELDS) {
+    if (input[key] === undefined || input[key] === null) input[key] = "";
+    else if (typeof input[key] !== "string") return null;
+  }
+  for (const key of ["secureOn", "solPassword"]) {
+    if (input[key] !== undefined && typeof input[key] !== "string") return null;
+  }
+  return input as unknown as DeviceInput;
+}
+
 export function validateInput(input: DeviceInput): string | null {
   if (typeof input !== "object" || input === null) return "Invalid device";
   const mac = String(input.macAddress ?? "").trim();

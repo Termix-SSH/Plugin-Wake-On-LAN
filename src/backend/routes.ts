@@ -6,11 +6,11 @@ import type {
 import type {
   CommandKind,
   DeviceDetail,
-  DeviceInput,
   DeviceSummary,
   ScanResponse,
 } from "../shared/types.js";
 import {
+  normalizeInput,
   relaysOf,
   runsOnServer,
   toConfig,
@@ -251,7 +251,8 @@ export function registerWakeOnLanRoutes(
     if (!(await allowed("edit", host.id))) {
       return res.status(403).json({ error: "You can't edit this host" });
     }
-    const input = req.body as DeviceInput;
+    const input = normalizeInput(req.body);
+    if (!input) return res.status(400).json({ error: "Invalid device" });
     const problem = validateInput(input);
     if (problem) return res.status(400).json({ error: problem });
     if (runsOnServer(input) && !(await ctx.rbac.has("server-commands"))) {

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.2
+
+### Fixed
+
+- Saving a power device without a MAC or broadcast address field gives a clear error instead of a server error
+
 ## 1.4.1
 
 ### Fixed

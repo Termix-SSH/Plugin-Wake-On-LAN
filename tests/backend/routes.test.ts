@@ -155,6 +155,27 @@ describe("routes", () => {
   });
 
   describe("saving", () => {
+    it("answers 400, not 500, when text fields are missing", async () => {
+      server = await startServer({
+        hosts: [hostOf(1)],
+        permissions: ALL_PERMISSIONS,
+      });
+      const { macAddress, broadcastAddress, lanIp, ...rest } = input();
+      void macAddress;
+      void broadcastAddress;
+      void lanIp;
+      const partial = await server.request("PUT", "/devices/1", {
+        body: { ...rest, lanIp: 5 },
+      });
+      expect(partial.status).toBe(400);
+      const empty = await server.request("PUT", "/devices/1", { body: [] });
+      expect(empty.status).toBe(400);
+      const noMac = await server.request("PUT", "/devices/1", {
+        body: { ...rest, lanIp: "" },
+      });
+      expect(noMac.status).toBe(200);
+    });
+
     it("removes a device from Power while keeping its host", async () => {
       server = await startServer({
         hosts: [hostOf(1)],
